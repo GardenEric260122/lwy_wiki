@@ -54,36 +54,43 @@ line-height:1.8;
 '''[[教授列表|<span style="color:var(--wy-heading-2);">教授列表</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
+
 [[File:Institute.svg|56px|link=机构列表]]
 <br><br>
 '''[[机构列表|<span style="color:var(--wy-heading-2);">机构列表</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
+
 [[File:School.svg|56px|link=学校列表]]
 <br><br>
 '''[[学校列表|<span style="color:var(--wy-heading-2);">学校列表</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
+
 [[File:Concept.svg|56px|link=概念列表]]
 <br><br>
 '''[[概念列表|<span style="color:var(--wy-heading-2);">概念列表</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
+
 [[File:Event.svg|56px|link=事件]]
 <br><br>
 '''[[事件|<span style="color:var(--wy-heading-2);">事件</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
+
 [[File:Tutorial.svg|56px|link=文亚宇宙世界观写作指南]]
 <br><br>
 '''[[文亚宇宙世界观写作指南|<span style="color:var(--wy-heading-2);">写作指南与模板</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
-[[File:Category.svg|56px|link=Special:Categories]]
+
+[[File:Archive.svg|56px|link=档案]]
 <br><br>
-'''[[Special:Categories|<span style="color:var(--wy-heading-2);">分类</span>]]'''
+'''[[档案|<span style="color:var(--wy-heading-2);">档案</span>]]'''
 </div>
 <div style="background:var(--wy-bg-card);border:1px solid var(--wy-border-color);border-radius:14px;padding:22px;text-align:center;box-shadow:var(--wy-shadow-sm);">
+
 [[File:History.svg|56px|link=Special:RecentChanges]]
 <br><br>
 '''[[Special:RecentChanges|<span style="color:var(--wy-heading-2);">最近更改</span>]]'''

@@ -331,6 +331,7 @@ font-weight:bold;
 <div class="wy-letter-rule"></div>
 <div class="wy-letter-card">
 * [[孙笑川教授相关指控]]
+* [[SakuraBox]]
 </div>
 
 <!-- T -->
