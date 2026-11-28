@@ -1,0 +1,97 @@
+<!-- 档案页 · 页面级优化版。仅使用内联样式 + wiki 原生链接语法，无需修改 MediaWiki:Common.css。注意：MediaWiki 不允许直接写锚标签，页内跳转一律用 [[#锚点|文字]]。 -->
+<div style="margin-bottom:8px;">
+<div style="font-family:Georgia,'Songti SC',serif;font-size:12px;font-style:italic;letter-spacing:5px;text-transform:uppercase;color:var(--wy-accent-bright);">ARCHIVUM · INDEX</div>
+<div style="margin:8px 0 6px;font-family:Georgia,'Songti SC',serif;font-size:36px;font-weight:700;line-height:1.2;color:var(--wy-heading-1);letter-spacing:1px;">档案</div>
+<hr style="width:64px;height:3px;margin:16px 0 0;background:var(--wy-accent);border:0;">
+</div>
+
+
+<div id="wy-video" style="scroll-margin-top:60px;">
+<h2 style="margin-top:1.6em;">视频记录</h2>
+<p style="margin:10px 0 14px;font-size:13px;color:var(--wy-text-muted);font-family:Georgia,'Songti SC',serif;font-style:italic;">影音资料的外部镜像与转载合集，标注来源平台与更新状态。</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;">
+
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:18px 20px;background:#1B2A41;color:#F7F1E4;border:1px solid #8C6D3F;border-left:5px solid #B08D57;border-radius:12px 0 12px 12px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);box-shadow:0 6px 20px rgba(27,42,65,.2);filter:drop-shadow(0 4px 8px rgba(27,42,65,.2));">
+<div style="flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#F7F1E4;color:#1B2A41;border-radius:6px;font-family:Georgia,'Songti SC',serif;font-size:22px;font-weight:700;line-height:1;">影</div>
+<div style="flex:1 1 220px;min-width:0;">
+<span style="display:block;font-family:Georgia,'Songti SC',serif;font-size:16px;font-weight:700;line-height:1.45;color:#F7F1E4;">[https://archive.org/details/li_wen_ya <span style="color:#EDE4D3;font-family:Georgia,'Songti SC',serif;font-weight:700;">李文亚教授视频全集</span>]</span>
+<div style="margin:4px 0 10px;font-family:Georgia,'Songti SC',serif;font-style:italic;font-size:12.5px;color:#EDE4D3;">互联网档案馆收录，来自抖音镜像的完整视频归档</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+<span style="display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#F7F1E4;background:rgba(247,241,228,.12);border:1px solid rgba(247,241,228,.3);">镜像</span>
+<span style="font-family:'Courier New',monospace;font-size:11px;color:#C9BBA0;">archive.org</span>
+</div>
+</div>
+<div style="flex:0 0 auto;font-family:'Courier New',monospace;font-size:11px;color:#C9BBA0;white-space:nowrap;">更新至 2026-07-25</div>
+</div>
+
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:18px 20px;background:#1B2A41;color:#F7F1E4;border:1px solid #8C6D3F;border-left:5px solid #B08D57;border-radius:12px 0 12px 12px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);box-shadow:0 6px 20px rgba(27,42,65,.2);filter:drop-shadow(0 4px 8px rgba(27,42,65,.2));">
+<div style="flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#F7F1E4;color:#1B2A41;border-radius:6px;font-family:Georgia,'Songti SC',serif;font-size:22px;font-weight:700;line-height:1;">影</div>
+<div style="flex:1 1 220px;min-width:0;">
+<span style="display:block;font-family:Georgia,'Songti SC',serif;font-size:16px;font-weight:700;line-height:1.45;color:#F7F1E4;">[https://space.bilibili.com/178757758/lists/6850492 <span style="color:#EDE4D3;font-family:Georgia,'Songti SC',serif;font-weight:700;">秦王扫六合 · 合集「民科TV」</span>]</span>
+<div style="margin:4px 0 10px;font-family:Georgia,'Songti SC',serif;font-style:italic;font-size:12.5px;color:#EDE4D3;">Bilibili 持续更新的转载合集，来源为抖音</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+<span style="display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#F7F1E4;background:transparent;border:1px solid rgba(247,241,228,.55);">持续更新</span>
+<span style="display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#F7F1E4;background:rgba(247,241,228,.12);border:1px solid rgba(247,241,228,.3);">转载</span>
+<span style="font-family:'Courier New',monospace;font-size:11px;color:#C9BBA0;">bilibili.com</span>
+</div>
+</div>
+<div style="flex:0 0 auto;font-family:'Courier New',monospace;font-size:11px;color:#C9BBA0;white-space:nowrap;">持续更新</div>
+</div>
+
+</div>
+</div>
+
+<div id="wy-files" style="scroll-margin-top:60px;">
+<h2 style="margin-top:1.6em;">文件档案</h2>
+<p style="margin:10px 0 14px;font-size:13px;color:var(--wy-text-muted);font-family:Georgia,'Songti SC',serif;font-style:italic;">代码仓库与语料文件，包含每日镜像与已校对字幕等可引用资料。</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;">
+
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:18px 20px;background:#6B2737;color:#F7F1E4;border:1px solid #8C6D3F;border-left:5px solid #B08D57;border-radius:12px 0 12px 12px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);box-shadow:0 6px 20px rgba(107,39,55,.22);filter:drop-shadow(0 4px 8px rgba(107,39,55,.22));">
+<div style="flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#F7F1E4;color:#6B2737;border-radius:6px;font-family:Georgia,'Songti SC',serif;font-size:22px;font-weight:700;line-height:1;">码</div>
+<div style="flex:1 1 220px;min-width:0;">
+<span style="display:block;font-family:Georgia,'Songti SC',serif;font-size:16px;font-weight:700;line-height:1.45;color:#F7F1E4;">[https://github.com/GardenEric260122/lwy_wiki <span style="color:#EDE4D3;font-family:Georgia,'Songti SC',serif;font-weight:700;">文亚宇宙世界观 Wiki · GitHub 仓库</span>]</span>
+<div style="margin:4px 0 10px;font-family:Georgia,'Songti SC',serif;font-style:italic;font-size:12.5px;color:#EDE4D3;">本站内容的每日自动镜像备份</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+<span style="display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#F7F1E4;background:rgba(247,241,228,.12);border:1px solid rgba(247,241,228,.3);">每日镜像</span>
+<span style="font-family:'Courier New',monospace;font-size:11px;color:#EDE4D3;">github.com</span>
+</div>
+</div>
+<div style="flex:0 0 auto;font-family:'Courier New',monospace;font-size:11px;color:#EDE4D3;white-space:nowrap;">每日同步</div>
+</div>
+
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:18px 20px;background:#6B2737;color:#F7F1E4;border:1px solid #8C6D3F;border-left:5px solid #B08D57;border-radius:12px 0 12px 12px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);box-shadow:0 6px 20px rgba(107,39,55,.22);filter:drop-shadow(0 4px 8px rgba(107,39,55,.22));">
+<div style="flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#F7F1E4;color:#6B2737;border-radius:6px;font-family:Georgia,'Songti SC',serif;font-size:22px;font-weight:700;line-height:1;">文</div>
+<div style="flex:1 1 220px;min-width:0;">
+<span style="display:block;font-family:Georgia,'Songti SC',serif;font-size:16px;font-weight:700;line-height:1.45;color:#F7F1E4;">[https://github.com/ylhcqN/liwenya_video_sub <span style="color:#EDE4D3;font-family:Georgia,'Songti SC',serif;font-weight:700;">李文亚视频字幕（已校对）</span>]</span>
+<div style="margin:4px 0 10px;font-family:Georgia,'Songti SC',serif;font-style:italic;font-size:12.5px;color:#EDE4D3;">视频转写字幕文本，已完成人工校对</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+<span style="display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#F7F1E4;background:transparent;border:1px solid rgba(247,241,228,.55);">已校对</span>
+<span style="font-family:'Courier New',monospace;font-size:11px;color:#EDE4D3;">github.com</span>
+</div>
+</div>
+<div style="flex:0 0 auto;font-family:'Courier New',monospace;font-size:11px;color:#EDE4D3;white-space:nowrap;">—</div>
+</div>
+
+</div>
+</div>
+
+<div id="wy-guide" style="scroll-margin-top:60px;">
+<h2 style="margin-top:1.6em;">写作指南</h2>
+<p style="margin:10px 0 14px;font-size:13px;color:var(--wy-text-muted);font-family:Georgia,'Songti SC',serif;font-style:italic;">面向编辑者的辅助工具与规范，供新条目撰写时参考。</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;">
+
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:18px 20px;background:#4A5D45;color:#F7F1E4;border:1px solid #8C6D3F;border-left:5px solid #B08D57;border-radius:12px 0 12px 12px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);box-shadow:0 6px 20px rgba(74,93,69,.22);filter:drop-shadow(0 4px 8px rgba(74,93,69,.22));">
+<div style="flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#F7F1E4;color:#4A5D45;border-radius:6px;font-family:Georgia,'Songti SC',serif;font-size:22px;font-weight:700;line-height:1;">工</div>
+<div style="flex:1 1 220px;min-width:0;">
+<span style="display:block;font-family:Georgia,'Songti SC',serif;font-size:16px;font-weight:700;line-height:1.45;color:#F7F1E4;">[https://github.com/ylhcqN/Wenya_Wiki_skills <span style="color:#EDE4D3;font-family:Georgia,'Songti SC',serif;font-weight:700;">文亚宇宙世界观 Wiki · AI 辅助 Skill</span>]</span>
+<div style="margin:4px 0 10px;font-family:Georgia,'Songti SC',serif;font-style:italic;font-size:12.5px;color:#EDE4D3;">协助撰写与维护条目的编辑器技能集合</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+<span style="display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#F7F1E4;background:rgba(247,241,228,.12);border:1px solid rgba(247,241,228,.3);">工具</span>
+<span style="font-family:'Courier New',monospace;font-size:11px;color:#EDE4D3;">github.com</span>
+</div>
+</div>
+<div style="flex:0 0 auto;font-family:'Courier New',monospace;font-size:11px;color:#EDE4D3;white-space:nowrap;">—</div>
+</div>
+
+</div>
+</div>

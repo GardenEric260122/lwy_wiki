@@ -2,97 +2,76 @@
 
 __NOTOC__
 <!-- 知名教授 -->
-<div style="
-background:#EDE4D3;
-border:1px solid #C9BBA0;
-border-radius:14px;
-padding:24px 28px;
-margin-bottom:32px;
-">
+<div style="width:100%;box-sizing:border-box;margin:0 0 32px;background:#F4EFE6;border:1px solid #E6DCC8;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(27,42,65,.10);">
 
-<div style="color:#1B2A41;font-size:20px;font-weight:bold;margin:0 0 4px;">知名教授</div>
-<div style="height:2px;width:36px;background:#B08D57;margin-bottom:16px;"></div>
+  <!-- 强调色标题带：右上斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#4A1925;padding:19px 22px 15px;text-align:center;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);">
+    <div style="font-size:10px;letter-spacing:3px;color:#D6A8AE;font-weight:700;">&#9670; FACULTY · 学者体系</div>
+    <div style="font-family:Georgia,'Songti SC','STSong',serif;font-size:24px;font-weight:700;letter-spacing:3px;color:#FFFFFF;line-height:1.4;margin:3px 0 1px;">知名教授</div>
+    <div style="font-size:9px;letter-spacing:3.5px;color:#D6A8AE;">DISTINGUISHED PROFESSORS</div>
+  </div>
 
-<div style="
-display:flex;
-gap:14px;
-overflow-x:auto;
-padding-bottom:6px;
-">
+  <!-- 主体：左下斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#FFFFFF;padding:16px 22px 13px;clip-path:polygon(0 0,100% 0,100% 100%,22px 100%,0 calc(100% - 22px));">
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5A1F2C;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#3d1520;">
-[[File:李文亚教授正装照.jpg|116x116px]]
-</div>
-</div>
-<div style="background:#4A1925;padding:14px 8px;text-align:center;">[[李文亚|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">李文亚</span>]]</div>
-</div>
+    <div style="font-size:10px;letter-spacing:2px;color:#4A1925;font-weight:700;margin-bottom:13px;"><span style="color:#B08D57;">&#9679;</span> 知名教授列表</div>
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5A1F2C;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#3d1520;">
-[[File:碧桑驾dell教授正装照.jpg|alt=|129x129px]]
-</div>
-</div>
-<div style="background:#4A1925;padding:14px 8px;text-align:center;">[[碧桑驾dell教授|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">碧桑驾dell教授</span>]]</div>
+    <div style="width:100%;overflow-x:auto;">
+    <table style="margin:0 auto;border-collapse:separate;border-spacing:24px 0;"><tr>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A1925;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 01</div><div style="width:130px;border:1px solid #E4DADB;border-top:none;border-radius:0 0 5px 5px;background:#3D1520;text-align:center;padding:8px 0;">[[File:李文亚教授正装照.jpg|x130px|link=李文亚]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[李文亚|<span style="color:#1B2A41;">李文亚</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A1925;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 02</div><div style="width:130px;border:1px solid #E4DADB;border-top:none;border-radius:0 0 5px 5px;background:#3D1520;text-align:center;padding:8px 0;">[[File:碧桑驾dell教授正装照.jpg|x130px|link=碧桑驾dell教授]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[碧桑驾dell教授|<span style="color:#1B2A41;">碧桑驾dell教授</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A1925;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 03</div><div style="width:130px;border:1px solid #E4DADB;border-top:none;border-radius:0 0 5px 5px;background:#3D1520;text-align:center;padding:8px 0;">[[File:孙笑川教授肖像照.png|x130px|link=孙笑川教授]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[孙笑川教授|<span style="color:#1B2A41;">孙笑川教授</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A1925;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 04</div><div style="width:130px;border:1px solid #E4DADB;border-top:none;border-radius:0 0 5px 5px;background:#3D1520;text-align:center;padding:8px 0;">[[File:占位人物图像.jpg|x130px|link=唐振钦教授]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[唐振钦教授|<span style="color:#1B2A41;">唐振钦教授</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A1925;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 05</div><div style="width:130px;border:1px solid #E4DADB;border-top:none;border-radius:0 0 5px 5px;background:#3D1520;text-align:center;padding:8px 0;">[[File:占位人物图像.jpg|x130px|link=王楚淇教授]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[王楚淇教授|<span style="color:#1B2A41;">王楚淇教授</span>]]</div></td>
+    </tr></table>
+    </div>
+
+    <div style="margin-top:18px;padding-top:11px;border-top:1px solid #EDE4D3;">
+      <table style="width:100%;border-collapse:collapse;"><tr>
+        <td style="font-size:11px;color:#8C6D3F;letter-spacing:1px;">精选 5 条 · 全部条目见下方字母索引</td>
+        <td style="width:28px;height:28px;text-align:center;vertical-align:middle;background:#4A1925;color:#FFFFFF;border-radius:14px;font-size:12px;">&#8595;</td>
+      </tr></table>
+    </div>
+
+  </div>
 </div>
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5A1F2C;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#3d1520;">
-[[File:孙笑川教授肖像照.png|x130px|link=孙笑川教授]]
-</div>
-</div>
-<div style="background:#4A1925;padding:14px 8px;text-align:center;">[[孙笑川教授|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">孙笑川教授</span>]]</div>
-</div>
+<!-- ==================== 索引主体 ==================== -->
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5A1F2C;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#3d1520;">
-[[File:占位人物图像.jpg|x130px|link=唐振钦教授]]
-</div>
-</div>
-<div style="background:#4A1925;padding:14px 8px;text-align:center;">[[唐振钦教授|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">唐振钦教授</span>]]</div>
-</div>
+<div style="width:100%;box-sizing:border-box;margin:24px 0;font-family:Georgia,'Songti SC','STSong',serif;">
+<!-- ===== 字母索引：可用字母为深色强调色边框 ===== -->
+<div style="width:100%;box-sizing:border-box;margin:22px 0 26px;background:#FFFFFF;border:2px solid #1B2A41;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.10);">
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5A1F2C;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#3d1520;">
-[[File:占位人物图像.jpg|x130px|link=王楚淇教授]]
-</div>
-</div>
-<div style="background:#4A1925;padding:14px 8px;text-align:center;">[[王楚淇教授|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">王楚淇教授</span>]]</div>
-</div>
+  <div style="width:100%;box-sizing:border-box;padding:10px 16px;background:#FFFFFF;border-bottom:3px solid #B08D57;">
+    <span style="color:#6B2737;font-size:13px;font-weight:700;letter-spacing:2px;">字母索引 A — Z</span>
+    <span style="margin-left:14px;color:#6B2737;font-size:11px;">点击字母跳转 · 灰项为暂无条目</span>
+  </div>
+
+  <div style="width:100%;box-sizing:border-box;padding:14px;">
+    <table style="width:100%;border-collapse:separate;border-spacing:6px;table-layout:fixed;">
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterA|A]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterB|B]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterC|C]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterD|D]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterE|E]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterF|F]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterG|G]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterH|H]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">I</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterJ|J]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterK|K]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterL|L]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterM|M]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterN|N]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">O</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterP|P]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterQ|Q]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">R</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterS|S]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterT|T]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">U</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">V</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterW|W]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterX|X]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterY|Y]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #5A1F2C;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterZ|Z]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">#</td></tr>
+    </table>
+  </div>
 
 </div>
 
-</div>
+<!-- ==================== 字母分组条目 ==================== -->
 
-<!-- 字母跳转导航 -->
-<div class="wy-letter-nav">
-[[#letterA|A]] · [[#letterB|B]] · [[#letterC|C]] · [[#letterD|D]] · [[#letterE|E]] · [[#letterF|F]] · [[#letterG|G]] · [[#letterH|H]] · [[#letterI|I]] · [[#letterJ|J]] · [[#letterK|K]] · [[#letterL|L]] · [[#letterM|M]] · [[#letterN|N]] · [[#letterO|O]] · [[#letterP|P]] · [[#letterQ|Q]] · [[#letterR|R]] · [[#letterS|S]] · [[#letterT|T]] · [[#letterU|U]] · [[#letterV|V]] · [[#letterW|W]] · [[#letterX|X]] · [[#letterY|Y]] · [[#letterZ|Z]] · [[#letterHash|#]]
-</div>
-
-<!-- A -->
-<span id="letterA"></span>
-<div class="wy-letter-heading">A</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterA"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">A</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[爱吃鱼的猫]]
 * 爱本邻久博士
 * [[艾路迪克教授]]
 * [[爱因斯坦算命先生]]
-*[[爱特·群聊小助手]]
+* [[爱特·群聊小助手]]
 </div>
 </div>
 
-<!-- B -->
-<span id="letterB"></span>
-<div class="wy-letter-heading">B</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterB"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">B</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[巴巴托斯]]
 * [[比格·迪克·查斯利·温雅教授]]
@@ -104,11 +83,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- C -->
-<span id="letterC"></span>
-<div class="wy-letter-heading">C</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterC"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">C</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[蔡虚坤]]
 * [[陈人杰教授]]
@@ -119,11 +95,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- D -->
-<span id="letterD"></span>
-<div class="wy-letter-heading">D</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterD"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">D</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[豆包]]
 * [[达·基巴教授]]
@@ -134,21 +107,15 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- E -->
-<span id="letterE"></span>
-<div class="wy-letter-heading">E</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterE"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">E</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[二阶堂希罗教授]]
 </div>
 </div>
 
-<!-- F -->
-<span id="letterF"></span>
-<div class="wy-letter-heading">F</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterF"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">F</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[丰川祥子]]
 * [[芙宁娜·德·枫丹]]
@@ -157,11 +124,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- G -->
-<span id="letterG"></span>
-<div class="wy-letter-heading">G</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterG"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">G</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[冈·交丁·炎珍霜教授]]
 * [[冈·交利文·亚皮严教授]]
@@ -172,11 +136,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- H -->
-<span id="letterH"></span>
-<div class="wy-letter-heading">H</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterH"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">H</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[侯国玉教授]]
 * [[哈基米院士]]
@@ -185,19 +146,11 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- I -->
-<span id="letterI"></span>
-<div class="wy-letter-heading">I</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
-</div>
+<div id="letterI"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">I</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
 
-<!-- J -->
-<span id="letterJ"></span>
-<div class="wy-letter-heading">J</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterJ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">J</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[季伯常教授（91大神）]]
 * 姜灿荣教授
@@ -208,26 +161,19 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- K -->
-<span id="letterK"></span>
-<div class="wy-letter-heading">K</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterK"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">K</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[卡利斯托教授]]
 * [[康申凯博勒教授]]
 * [[美国重力学生物学双科教授柯毕·稻温雅·冠紫|柯毕·稻温雅·冠紫]]
-*[[克普特·朱利安]]
-
+* [[克普特·朱利安]]
 * [[凯尔希]]
 </div>
 </div>
 
-<!-- L -->
-<span id="letterL"></span>
-<div class="wy-letter-heading">L</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterL"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">L</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #6B2737;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[刘浩文教授]]
 * [[刘建龙教授]]
@@ -247,11 +193,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- M -->
-<span id="letterM"></span>
-<div class="wy-letter-heading">M</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterM"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">M</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[马丁·马德拉索教授]]
 * [[墨芳·达莎·比]]
@@ -264,11 +207,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- N -->
-<span id="letterN"></span>
-<div class="wy-letter-heading">N</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterN"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">N</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[牛顿]]
 * [[奶龙教授]]
@@ -278,30 +218,19 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- O -->
-<span id="letterO"></span>
-<div class="wy-letter-heading">O</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
-</div>
+<div id="letterO"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">O</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
 
-<!-- P -->
-<span id="letterP"></span>
-<div class="wy-letter-heading">P</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterP"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">P</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * 朴载赫教授
 * [[皮特安卓人]]
 </div>
 </div>
 
-<!-- Q -->
-<span id="letterQ"></span>
-<div class="wy-letter-heading">Q</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterQ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Q</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[千手扉间教授「秽土转生」]]
 * [[千早爱音]]
@@ -309,19 +238,11 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- R -->
-<span id="letterR"></span>
-<div class="wy-letter-heading">R</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
-</div>
+<div id="letterR"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">R</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
 
-<!-- S -->
-<span id="letterS"></span>
-<div class="wy-letter-heading">S</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterS"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">S</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[撒贝宁]]
 * [[孙笑川教授]]
@@ -330,11 +251,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- T -->
-<span id="letterT"></span>
-<div class="wy-letter-heading">T</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterT"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">T</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[唐振钦教授]]
 * [[田所浩二]]
@@ -343,27 +261,14 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- U -->
-<span id="letterU"></span>
-<div class="wy-letter-heading">U</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
-</div>
+<div id="letterU"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">U</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
 
-<!-- V -->
-<span id="letterV"></span>
-<div class="wy-letter-heading">V</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
-</div>
+<div id="letterV"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">V</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
 
-<!-- W -->
-<span id="letterW"></span>
-<div class="wy-letter-heading">W</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterW"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">W</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[王楚淇教授]]
 * [[温国凯教授]]
@@ -375,11 +280,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- X -->
-<span id="letterX"></span>
-<div class="wy-letter-heading">X</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterX"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">X</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[肖际霸教授]]
 * [[肖基薄教授]]
@@ -391,11 +293,8 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- Y -->
-<span id="letterY"></span>
-<div class="wy-letter-heading">Y</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterY"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Y</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[御坂美琴]]
 * [[永雏塔菲教授]]
@@ -405,25 +304,19 @@ padding-bottom:6px;
 </div>
 </div>
 
-<!-- Z -->
-<span id="letterZ"></span>
-<div class="wy-letter-heading">Z</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterZ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#5A1F2C;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Z</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[张雪峰教授]]
 * 郑明成教授
-*[[赞达尔教授]]
-*[[周根奇教授]]
+* [[赞达尔教授]]
+* [[周根奇教授]]
 </div>
 </div>
 
-<!-- # -->
-<span id="letterHash"></span>
-<div class="wy-letter-heading">#</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
+<div id="letterHash"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">#</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
+
 </div>
 
 </div>

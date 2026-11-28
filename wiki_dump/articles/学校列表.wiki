@@ -3,119 +3,99 @@
 __NOTOC__
 
 <!-- 优秀学校 -->
-<div style="
-background:#EDE4D3;
-border:1px solid #C9BBA0;
-border-radius:14px;
-padding:24px 28px;
-margin-bottom:32px;
-">
+<div style="width:100%;box-sizing:border-box;margin:0 0 32px;background:#F4EFE6;border:1px solid #E6DCC8;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(27,42,65,.10);">
 
-<div style="color:#1B2A41;font-size:20px;font-weight:bold;margin:0 0 4px;">优秀学校</div>
-<div style="height:2px;width:36px;background:#B08D57;margin-bottom:16px;"></div>
+  <!-- 强调色标题带：右上斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#4A5D45;padding:19px 22px 15px;text-align:center;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);">
+    <div style="font-size:10px;letter-spacing:3px;color:#BACBAC;font-weight:700;">&#9670; ACADEMIA · 院校体系</div>
+    <div style="font-family:Georgia,'Songti SC','STSong',serif;font-size:24px;font-weight:700;letter-spacing:3px;color:#FFFFFF;line-height:1.4;margin:3px 0 1px;">优秀学校</div>
+    <div style="font-size:9px;letter-spacing:3.5px;color:#BACBAC;">EXCELLENT SCHOOLS</div>
+  </div>
 
-<div style="
-display:flex;
-gap:14px;
-overflow-x:auto;
-padding-bottom:6px;
-">
+  <!-- 主体：左下斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#FFFFFF;padding:16px 22px 13px;clip-path:polygon(0 0,100% 0,100% 100%,22px 100%,0 calc(100% - 22px));">
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5C7355;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#263A22;">
-[[File:卢关大学校徽.png|x130px|link=卢关大学]]
-</div>
-</div>
-<div style="background:#4A5D45;padding:14px 8px;text-align:center;">[[卢关大学|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">卢关大学</span>]]</div>
-</div>
+    <div style="font-size:10px;letter-spacing:2px;color:#4A5D45;font-weight:700;margin-bottom:13px;"><span style="color:#B08D57;">&#9679;</span> 优秀学校列表</div>
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5C7355;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#263A22;">
-[[File:南京大学.png|x130px|link=南京大学]]
-</div>
-</div>
-<div style="background:#4A5D45;padding:14px 8px;text-align:center;">[[南京大学|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">南京大学</span>]]</div>
+    <div style="width:100%;overflow-x:auto;">
+    <table style="margin:0 auto;border-collapse:separate;border-spacing:24px 0;"><tr>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A5D45;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 01</div><div style="width:130px;border:1px solid #DDE1D6;border-top:none;border-radius:0 0 5px 5px;background:#263A22;text-align:center;padding:8px 0;">[[File:卢关大学校徽.png|x130px|link=卢关大学]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[卢关大学|<span style="color:#1B2A41;">卢关大学</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A5D45;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 02</div><div style="width:130px;border:1px solid #DDE1D6;border-top:none;border-radius:0 0 5px 5px;background:#263A22;text-align:center;padding:8px 0;">[[File:南京大学.png|x130px|link=南京大学]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[南京大学|<span style="color:#1B2A41;">南京大学</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#4A5D45;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 03</div><div style="width:130px;border:1px solid #DDE1D6;border-top:none;border-radius:0 0 5px 5px;background:#263A22;text-align:center;padding:8px 0;">[[File:蜘蛛巢大学校徽.png|x130px|link=蜘蛛巢大学]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[蜘蛛巢大学|<span style="color:#1B2A41;">蜘蛛巢大学</span>]]</div></td>
+    </tr></table>
+    </div>
+
+    <div style="margin-top:18px;padding-top:11px;border-top:1px solid #EDE4D3;">
+      <table style="width:100%;border-collapse:collapse;"><tr>
+        <td style="font-size:11px;color:#8C6D3F;letter-spacing:1px;">精选 3 条 · 全部条目见下方字母索引</td>
+        <td style="width:28px;height:28px;text-align:center;vertical-align:middle;background:#4A5D45;color:#FFFFFF;border-radius:14px;font-size:12px;">&#8595;</td>
+      </tr></table>
+    </div>
+
+  </div>
 </div>
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#5C7355;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#263A22;">
-[[File:蜘蛛巢大学校徽.png|x130px|link=蜘蛛巢大学]]
-</div>
-</div>
-<div style="background:#4A5D45;padding:14px 8px;text-align:center;">[[蜘蛛巢大学|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">蜘蛛巢大学</span>]]</div>
-</div>
+<!-- ==================== 索引主体 ==================== -->
+
+<!-- ==================== 索引主体 ==================== -->
+<!-- ===== 字母索引：可用字母为深色强调色边框 ===== -->
+<div style="width:100%;box-sizing:border-box;margin:22px 0 26px;background:#FFFFFF;border:2px solid #1B2A41;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.10);">
+
+  <div style="width:100%;box-sizing:border-box;padding:10px 16px;background:#FFFFFF;border-bottom:3px solid #B08D57;">
+    <span style="color:#6B2737;font-size:13px;font-weight:700;letter-spacing:2px;">字母索引 A — Z</span>
+    <span style="margin-left:14px;color:#6B2737;font-size:11px;">点击字母跳转 · 灰项为暂无条目</span>
+  </div>
+
+  <div style="width:100%;box-sizing:border-box;padding:14px;">
+    <table style="width:100%;border-collapse:separate;border-spacing:6px;table-layout:fixed;">
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">A</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterB|B]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">C</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterD|D]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">E</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterF|F]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">G</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterH|H]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">I</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterJ|J]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterK|K]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterL|L]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterM|M]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterN|N]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">O</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">P</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">Q</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">R</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterS|S]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterT|T]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">U</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">V</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">W</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterX|X]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterY|Y]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #4A5D45;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterZ|Z]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">#</td></tr>
+    </table>
+  </div>
 
 </div>
 
-</div>
+<!-- ==================== 字母分组条目 ==================== -->
 
-<!-- 字母跳转导航：有内容的字母可点，空字母显示为灰色 -->
-<div class="wy-letter-nav">
-<span class="wy-letter-disabled">A</span> · [[#letterB|B]] · <span class="wy-letter-disabled">C</span> · [[#letterD|D]] · <span class="wy-letter-disabled">E</span> · [[#letterF|F]] · <span class="wy-letter-disabled">G</span> · [[#letterH|H]] · <span class="wy-letter-disabled">I</span> · [[#letterJ|J]] · [[#letterK|K]] · [[#letterL|L]] · [[#letterM|M]] · [[#letterN|N]] · <span class="wy-letter-disabled">O</span> · <span class="wy-letter-disabled">P</span> · <span class="wy-letter-disabled">Q</span> · <span class="wy-letter-disabled">R</span> · [[#letterS|S]] · [[#letterT|T]] · <span class="wy-letter-disabled">U</span> · <span class="wy-letter-disabled">V</span> · <span class="wy-letter-disabled">W</span> · [[#letterX|X]] · [[#letterY|Y]] · [[#letterZ|Z]]
-</div>
-
-<!-- B -->
-<span id="letterB"></span>
-<div class="wy-letter-heading">B</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterB"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">B</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[贝利亚大学]]
-*[[博格塔科技大学]]
+* [[博格塔科技大学]]
 </div>
 
-<!-- D -->
-<span id="letterD"></span>
-<div class="wy-letter-heading">D</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterD"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">D</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[德玛西亚/诺克萨斯]]
 </div>
 
-<!-- F -->
-<span id="letterF"></span>
-<div class="wy-letter-heading">F</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterF"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">F</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[枫丹研究院]]
 * [[福建大学（FKING U）]]
 </div>
 
-<!-- H -->
-<span id="letterH"></span>
-<div class="wy-letter-heading">H</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterH"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">H</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[幻想乡♂大学]]
 * [[花园初中]]
 * [[霍格沃茨]]
 </div>
 
-<!-- J -->
-<span id="letterJ"></span>
-<div class="wy-letter-heading">J</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterJ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">J</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[剑桥鲁管智学院]]
 * [[九一大学]]
 </div>
 
-<!-- K -->
-<span id="letterK"></span>
-<div class="wy-letter-heading">K</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterK"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">K</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[卡塞尔学院]]
 * [[开原棋牌学院]]
 </div>
 
-<!-- L -->
-<span id="letterL"></span>
-<div class="wy-letter-heading">L</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterL"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">L</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[卢关大学]]
 * [[卢管高中]]
 * [[鲁管科技大学]]
@@ -123,31 +103,22 @@ padding-bottom:6px;
 * [[罗德岛大学]]
 </div>
 
-<!-- M -->
-<span id="letterM"></span>
-<div class="wy-letter-heading">M</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterM"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">M</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[美国导管子理工学院]]
 * [[魔女岛大学]]
 * [[麻豆大学]]
 </div>
 
-<!-- N -->
-<span id="letterN"></span>
-<div class="wy-letter-heading">N</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterN"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">N</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[尼基塔大学]]
 * [[南京大学]]
 * [[牛国英津大学]]
 </div>
 
-<!-- S -->
-<span id="letterS"></span>
-<div class="wy-letter-heading">S</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterS"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">S</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[桑德斯大学]]
 * [[圣安地列斯大学]]
 * [[恕瑞玛大学]]
@@ -155,29 +126,18 @@ padding-bottom:6px;
 * [[穗织中学]]
 </div>
 
-<!-- T -->
-<span id="letterT"></span>
-<div class="wy-letter-heading">T</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterT"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">T</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[特雷森学院]]
 * [[棠芯学府]]
 * [[泰姆瑞尔国立大学]]
 </div>
 
-<!-- W -->
-<span id="letterW"></span>
-<div class="wy-letter-heading">W</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
-暂无收录
-</div>
+<div id="letterW"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">W</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;font-style:italic;font-size:13px;">暂无收录</div>
 
-<!-- X -->
-<span id="letterX"></span>
-<div class="wy-letter-heading">X</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterX"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">X</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #6B2737;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[西西弗大学]]
 * [[下北泽大学]]
 * [[下北泽国立大学]]
@@ -187,24 +147,20 @@ padding-bottom:6px;
 * [[香港中文大学（深圳）]]
 </div>
 
-<!-- Y -->
-<span id="letterY"></span>
-<div class="wy-letter-heading">Y</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterY"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Y</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[英国挑担大学]]
 * [[圆蛤镇]]
 </div>
 
-<!-- Z -->
-<span id="letterZ"></span>
-<div class="wy-letter-heading">Z</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterZ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#4A5D45;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Z</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[蜘蛛巢大学]]
 * 祖安大学
 * [[中国民科大学]]
 * [[中国科学技术大学]]
+</div>
+
 </div>
 
 </div>

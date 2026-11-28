@@ -3,384 +3,140 @@
 __NOTOC__
 
 <!-- 制作创新理论 -->
-<div style="
-background:#E7F6F7;
-border:1px solid #A9D8D9;
-border-radius:14px;
-padding:24px 28px;
-margin-bottom:32px;
-">
+<div style="width:100%;box-sizing:border-box;margin:0 0 32px;background:#F4EFE6;border:1px solid #E6DCC8;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(27,42,65,.10);">
 
-<div style="
-color:#164E63;
-font-size:20px;
-font-weight:bold;
-margin:0 0 4px;
-">
-'''创新理论'''
+  <!-- 强调色标题带：右上斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#155E63;padding:19px 22px 15px;text-align:center;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);">
+    <div style="font-size:10px;letter-spacing:3px;color:#A9D2D3;font-weight:700;">&#9670; LEXICON · 概念体系</div>
+    <div style="font-family:Georgia,'Songti SC','STSong',serif;font-size:24px;font-weight:700;letter-spacing:3px;color:#FFFFFF;line-height:1.4;margin:3px 0 1px;">创新理论</div>
+    <div style="font-size:9px;letter-spacing:3.5px;color:#A9D2D3;">INNOVATIVE THEORIES</div>
+  </div>
+
+  <!-- 主体：左下斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#FFFFFF;padding:16px 22px 13px;clip-path:polygon(0 0,100% 0,100% 100%,22px 100%,0 calc(100% - 22px));">
+
+    <div style="font-size:10px;letter-spacing:2px;color:#155E63;font-weight:700;margin-bottom:13px;"><span style="color:#B08D57;">&#9679;</span> 创新理论列表</div>
+
+    <div style="width:100%;overflow-x:auto;">
+    <table style="margin:0 auto;border-collapse:separate;border-spacing:24px 0;"><tr>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#155E63;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 01</div><div style="width:130px;border:1px solid #DCE5E3;border-top:none;border-radius:0 0 5px 5px;background:#123B45;text-align:center;padding:8px 0;">[[File:光合作用不存在论 .png|x130px|link=光合作用不存在论]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[光合作用不存在论|<span style="color:#1B2A41;">光合作用不存在论</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#155E63;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 02</div><div style="width:130px;border:1px solid #DCE5E3;border-top:none;border-radius:0 0 5px 5px;background:#123B45;text-align:center;padding:8px 0;">[[File:白体生物.png|x130px|link=白体生物]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[白体生物|<span style="color:#1B2A41;">白体生物</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#155E63;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 03</div><div style="width:130px;border:1px solid #DCE5E3;border-top:none;border-radius:0 0 5px 5px;background:#123B45;text-align:center;padding:8px 0;">[[File:黑体生物.png|x130px|link=黑体生物]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[黑体生物|<span style="color:#1B2A41;">黑体生物</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#155E63;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 04</div><div style="width:130px;border:1px solid #DCE5E3;border-top:none;border-radius:0 0 5px 5px;background:#123B45;text-align:center;padding:8px 0;">[[File:叶绿体无气孔论.png|x130px|link=叶绿体无气孔论]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[叶绿体无气孔论|<span style="color:#1B2A41;">叶绿体无气孔论</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#155E63;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 05</div><div style="width:130px;border:1px solid #DCE5E3;border-top:none;border-radius:0 0 5px 5px;background:#123B45;text-align:center;padding:8px 0;">[[File:地球引力范围与运动解析.png|x130px|link=星球三重引力范围]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[星球三重引力范围|<span style="color:#1B2A41;">星球三重引力范围</span>]]</div></td>
+    </tr></table>
+    </div>
+
+    <div style="margin-top:18px;padding-top:11px;border-top:1px solid #EDE4D3;">
+      <table style="width:100%;border-collapse:collapse;"><tr>
+        <td style="font-size:11px;color:#8C6D3F;letter-spacing:1px;">精选 5 条 · 全部条目见下方字母索引</td>
+        <td style="width:28px;height:28px;text-align:center;vertical-align:middle;background:#155E63;color:#FFFFFF;border-radius:14px;font-size:12px;">&#8595;</td>
+      </tr></table>
+    </div>
+
+  </div>
 </div>
 
-<div style="
-height:2px;
-width:36px;
-background:#22B8B8;
-margin-bottom:16px;
-"></div>
+<!-- ===== 字母索引：可点字母为深绿边框 ===== -->
+<div style="width:100%;box-sizing:border-box;margin:22px 0 26px;background:#FFFFFF;border:2px solid #1B2A41;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.10);">
 
-<div style="
-display:flex;
-gap:14px;
-overflow-x:auto;
-padding-bottom:6px;
-">
+  <div style="width:100%;box-sizing:border-box;padding:10px 16px;background:#FFFFFF;border-bottom:3px solid #B08D57;">
+    <span style="color:#6B2737;font-size:13px;font-weight:700;letter-spacing:2px;">字母索引 A — Z</span>
+    <span style="margin-left:14px;color:#6B2737;font-size:11px;">点击字母跳转 · 灰项为暂无条目</span>
+  </div>
 
-<!-- 青色光合作用不存在论 -->
-<div style="flex:0 0 auto;width:150px;">
-
-<div style="
-background:#237C7E;
-padding:10px 10px 0 10px;
-">
-
-<div style="
-width:130px;
-height:130px;
-overflow:hidden;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#123B45;
-">
-
-[[File:光合作用不存在论 .png|x130px|link=光合作用不存在论]]
-
-</div>
+  <div style="width:100%;box-sizing:border-box;padding:14px;">
+    <table style="width:100%;border-collapse:separate;border-spacing:6px;table-layout:fixed;">
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">A</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterB|B]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterC|C]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterD|D]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">E</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">F</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterG|G]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterH|H]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">I</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterJ|J]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">K</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterL|L]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">M</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">N</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">O</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">P</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterQ|Q]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">R</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterS|S]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterT|T]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">U</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">V</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterW|W]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterX|X]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterY|Y]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #216C4E;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterZ|Z]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">#</td></tr>
+    </table>
+  </div>
 </div>
 
-<div style="
-background:#155E63;
-padding:14px 8px;
-text-align:center;
-">
+<!-- ==================== 字母分组条目 ==================== -->
 
-[[光合作用不存在论|
-<span style="
-color:#E8FFFF;
-font-size:15px;
-font-weight:bold;
-">
-光合作用不存在论
-</span>
-]]
-
-</div>
-</div>
-
-
-<!-- 白体生物 -->
-<div style="flex:0 0 auto;width:150px;">
-
-<div style="
-background:#237C7E;
-padding:10px 10px 0 10px;
-">
-
-<div style="
-width:130px;
-height:130px;
-overflow:hidden;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#123B45;
-">
-
-[[File:白体生物.png|x130px|link=白体生物]]
-
-</div>
-</div>
-
-<div style="
-background:#155E63;
-padding:14px 8px;
-text-align:center;
-">
-
-[[白体生物|
-<span style="
-color:#E8FFFF;
-font-size:15px;
-font-weight:bold;
-">
-白体生物
-</span>
-]]
-
-</div>
-</div>
-
-
-<!-- 黑体生物 -->
-<div style="flex:0 0 auto;width:150px;">
-
-<div style="
-background:#237C7E;
-padding:10px 10px 0 10px;
-">
-
-<div style="
-width:130px;
-height:130px;
-overflow:hidden;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#123B45;
-">
-
-[[File:黑体生物.png|x130px|link=黑体生物]]
-
-</div>
-</div>
-
-<div style="
-background:#155E63;
-padding:14px 8px;
-text-align:center;
-">
-
-[[黑体生物|
-<span style="
-color:#E8FFFF;
-font-size:15px;
-font-weight:bold;
-">
-黑体生物
-</span>
-]]
-
-</div>
-</div>
-
-
-<!-- 叶绿体无气孔论 -->
-<div style="flex:0 0 auto;width:150px;">
-
-<div style="
-background:#237C7E;
-padding:10px 10px 0 10px;
-">
-
-<div style="
-width:130px;
-height:130px;
-overflow:hidden;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#123B45;
-">
-
-[[File:叶绿体无气孔论.png|x130px|link=叶绿体无气孔论]]
-
-</div>
-</div>
-
-<div style="
-background:#155E63;
-padding:14px 8px;
-text-align:center;
-">
-
-[[叶绿体无气孔论|
-<span style="
-color:#E8FFFF;
-font-size:15px;
-font-weight:bold;
-">
-叶绿体无气孔论
-</span>
-]]
-
-</div>
-</div>
-
-
-<!-- 星球三重引力范围 -->
-<div style="flex:0 0 auto;width:150px;">
-
-<div style="
-background:#237C7E;
-padding:10px 10px 0 10px;
-">
-
-<div style="
-width:130px;
-height:130px;
-overflow:hidden;
-display:flex;
-align-items:center;
-justify-content:center;
-background:#123B45;
-">
-
-[[File:地球引力范围与运动解析.png|x130px|link=星球三重引力范围]]
-
-</div>
-</div>
-
-<div style="
-background:#155E63;
-padding:14px 8px;
-text-align:center;
-">
-
-[[星球三重引力范围|
-<span style="
-color:#E8FFFF;
-font-size:15px;
-font-weight:bold;
-">
-星球三重引力范围
-</span>
-]]
-
-</div>
-</div>
-
-</div>
-</div>
-
-<!-- 字母跳转导航：有内容的字母可点，空字母显示为灰色 -->
-<div class="wy-letter-nav">
-<span class="wy-letter-disabled">A</span> · [[#letterB|B]] ·  [[#letterC|C]]· [[#letterD|D]] · <span class="wy-letter-disabled">E</span> · <span class="wy-letter-disabled">F</span> · [[#letterG|G]] · [[#letterH|H]] · <span class="wy-letter-disabled">I</span> ·[[#letterJ|J]] · <span class="wy-letter-disabled">K</span> · [[#letterL|L]] · <span class="wy-letter-disabled">M</span> · <span class="wy-letter-disabled">N</span> · <span class="wy-letter-disabled">O</span> · <span class="wy-letter-disabled">P</span> · [[#letterQ|Q]] · <span class="wy-letter-disabled">R</span> · [[#letterS|S]] · [[#letterT|T]] · <span class="wy-letter-disabled">U</span> · <span class="wy-letter-disabled">V</span> · [[#letterW|W]] · [[#letterX|X]] · [[#letterY|Y]] · [[#letterZ|Z]]· <span class="wy-letter-disabled">#</span>
-</div>
-
-<!-- B -->
-<span id="letterB"></span>
-<div class="wy-letter-heading">B</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterB"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">B</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[白体生物]]
 </div>
 
-<!-- C -->
-<span id="letterC"></span>
-<div class="wy-letter-heading">C</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterC"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">C</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[长生之道(黑体生物理论延伸)]]
 </div>
 
-<!-- D -->
-<span id="letterD"></span>
-<div class="wy-letter-heading">D</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterD"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">D</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[地球运动模型]]
 * [[地球翻滚运动]]
 </div>
 
-<!-- G -->
-<span id="letterG"></span>
-<div class="wy-letter-heading">G</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterG"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">G</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[光合作用不存在论]]
 </div>
 
-<!-- H -->
-<span id="letterH"></span>
-<div class="wy-letter-heading">H</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterH"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">H</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #6B2737;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[黑体生物源石本源论]]
-
 * [[黑体生物]]
 * [[化学理论(未命名)]]
 </div>
 
-<!-- J -->
-<span id="letterJ"></span>
-<div class="wy-letter-heading">J</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterJ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">J</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[金坤奖]]
 </div>
 
-<!-- L -->
-<span id="letterL"></span>
-<div class="wy-letter-heading">L</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterL"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">L</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[李文亚粒子观]]
 * [[李文亚粒子]]
 </div>
 
-<!-- Q -->
-<span id="letterQ"></span>
-<div class="wy-letter-heading">Q</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterQ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Q</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[枪毙]]
 </div>
 
-<!-- S -->
-<span id="letterS"></span>
-<div class="wy-letter-heading">S</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterS"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">S</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[孙笑川教授相关指控]]
 * [[SakuraBox]]
 </div>
 
-<!-- T -->
-<span id="letterT"></span>
-<div class="wy-letter-heading">T</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterT"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">T</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[太阳直径四十二亿千米说]]
 </div>
 
-<!-- W -->
-<span id="letterW"></span>
-<div class="wy-letter-heading">W</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterW"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">W</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[文亚四定律]]
 </div>
 
-<!-- X -->
-<span id="letterX"></span>
-<div class="wy-letter-heading">X</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterX"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">X</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[星球三重引力范围]]
 </div>
 
-<!-- Y -->
-<span id="letterY"></span>
-<div class="wy-letter-heading">Y</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterY"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Y</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[叶绿体无气孔论]]
 * [[一次动能方程]]
 </div>
 
-<!-- Z -->
-<span id="letterZ"></span>
-<div class="wy-letter-heading">Z</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterZ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#216C4E;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Z</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[直转周线]]
 </div>
 
-<!-- # -->
-<span id="letterHash"></span>
-<div class="wy-letter-heading">#</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card wy-letter-card-empty">
+<div id="letterHash"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#8C6D3F;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">#</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FDFAF4;border:1px dashed #C9BBA0;border-radius:8px;padding:12px 18px;line-height:2;color:#8C6D3F;">
 暂无收录
+</div>
+
 </div>
 
 </div>

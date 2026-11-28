@@ -3,152 +3,121 @@
 __NOTOC__
 
 <!-- 知名机构 -->
-<div style="
-background:#EDE4D3;
-border:1px solid #C9BBA0;
-border-radius:14px;
-padding:24px 28px;
-margin-bottom:32px;
-">
+<div style="width:100%;box-sizing:border-box;margin:0 0 32px;background:#F4EFE6;border:1px solid #E6DCC8;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(27,42,65,.10);">
 
-<div style="color:#1B2A41;font-size:20px;font-weight:bold;margin:0 0 4px;">知名机构</div>
-<div style="height:2px;width:36px;background:#B08D57;margin-bottom:16px;"></div>
+  <!-- 强调色标题带：右上斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#1B2A41;padding:19px 22px 15px;text-align:center;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);">
+    <div style="font-size:10px;letter-spacing:3px;color:#A3B4C9;font-weight:700;">&#9670; REGISTRY · 机构体系</div>
+    <div style="font-family:Georgia,'Songti SC','STSong',serif;font-size:24px;font-weight:700;letter-spacing:3px;color:#FFFFFF;line-height:1.4;margin:3px 0 1px;">知名机构</div>
+    <div style="font-size:9px;letter-spacing:3.5px;color:#A3B4C9;">NOTABLE INSTITUTIONS</div>
+  </div>
 
-<div style="
-display:flex;
-gap:14px;
-overflow-x:auto;
-padding-bottom:6px;
-">
+  <!-- 主体：左下斜切 -->
+  <div style="width:100%;box-sizing:border-box;background:#FFFFFF;padding:16px 22px 13px;clip-path:polygon(0 0,100% 0,100% 100%,22px 100%,0 calc(100% - 22px));">
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#2E4A6B;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#16233A;">
-[[File:反114514研究所图徽.png|x130px|link=反114514研究所]]
-</div>
-</div>
-<div style="background:#1B2A41;padding:14px 8px;text-align:center;">[[反114514研究所|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">反114514研究所</span>]]</div>
-</div>
+    <div style="font-size:10px;letter-spacing:2px;color:#1B2A41;font-weight:700;margin-bottom:13px;"><span style="color:#B08D57;">&#9679;</span> 知名机构列表</div>
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#2E4A6B;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#16233A;">
-[[File:114514研究所logo by terminator7211.png|x130px|link=114514研究所]]
-</div>
-</div>
-<div style="background:#1B2A41;padding:14px 8px;text-align:center;">[[114514研究所|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">114514研究所</span>]]</div>
+    <div style="width:100%;overflow-x:auto;">
+    <table style="margin:0 auto;border-collapse:separate;border-spacing:24px 0;"><tr>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#1B2A41;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 01</div><div style="width:130px;border:1px solid #DCDDE0;border-top:none;border-radius:0 0 5px 5px;background:#16233A;text-align:center;padding:8px 0;">[[File:反114514研究所图徽.png|x130px|link=反114514研究所]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[反114514研究所|<span style="color:#1B2A41;">反114514研究所</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#1B2A41;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 02</div><div style="width:130px;border:1px solid #DCDDE0;border-top:none;border-radius:0 0 5px 5px;background:#16233A;text-align:center;padding:8px 0;">[[File:114514研究所logo by terminator7211.png|x130px|link=114514研究所]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[114514研究所|<span style="color:#1B2A41;">114514研究所</span>]]</div></td>
+<td style="width:132px;vertical-align:top;"><div style="width:72px;background:#1B2A41;color:#FFFFFF;font-size:8px;letter-spacing:1.1px;font-weight:700;text-align:center;padding:3px 0;">REF // 03</div><div style="width:130px;border:1px solid #DCDDE0;border-top:none;border-radius:0 0 5px 5px;background:#16233A;text-align:center;padding:8px 0;">[[File:1919810.png|x130px|link=1919810研究院]]</div><div style="margin-top:9px;font-size:13px;font-weight:700;line-height:1.45;">[[1919810研究院|<span style="color:#1B2A41;">1919810研究院</span>]]</div></td>
+    </tr></table>
+    </div>
+
+    <div style="margin-top:18px;padding-top:11px;border-top:1px solid #EDE4D3;">
+      <table style="width:100%;border-collapse:collapse;"><tr>
+        <td style="font-size:11px;color:#8C6D3F;letter-spacing:1px;">精选 3 条 · 全部条目见下方字母索引</td>
+        <td style="width:28px;height:28px;text-align:center;vertical-align:middle;background:#1B2A41;color:#FFFFFF;border-radius:14px;font-size:12px;">&#8595;</td>
+      </tr></table>
+    </div>
+
+  </div>
 </div>
 
-<div style="flex:0 0 auto;width:150px;">
-<div style="background:#2E4A6B;padding:10px 10px 0 10px;">
-<div style="width:130px;height:130px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#16233A;">
-[[File:1919810.png|x130px|link=1919810研究院]]
-</div>
-</div>
-<div style="background:#1B2A41;padding:14px 8px;text-align:center;">[[1919810研究院|<span style="color:#EDE4D3;font-size:15px;font-weight:bold;">1919810研究院</span>]]</div>
-</div>
+<!-- ==================== 索引主体 ==================== -->
+
+<div style="width:100%;box-sizing:border-box;margin:24px 0;font-family:Georgia,'Songti SC','STSong',serif;">
+
+<!-- ===== 字母索引：可用字母为深色强调色边框 ===== -->
+<div style="width:100%;box-sizing:border-box;margin:22px 0 26px;background:#FFFFFF;border:2px solid #1B2A41;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.10);">
+
+  <div style="width:100%;box-sizing:border-box;padding:10px 16px;background:#FFFFFF;border-bottom:3px solid #B08D57;">
+    <span style="color:#6B2737;font-size:13px;font-weight:700;letter-spacing:2px;">字母索引 A — Z</span>
+    <span style="margin-left:14px;color:#6B2737;font-size:11px;">点击字母跳转 · 灰项为暂无条目</span>
+  </div>
+
+  <div style="width:100%;box-sizing:border-box;padding:14px;">
+    <table style="width:100%;border-collapse:separate;border-spacing:6px;table-layout:fixed;">
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterA|A]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">B</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterC|C]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterD|D]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">E</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterF|F]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">G</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">H</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">I</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">J</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">K</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterL|L]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterM|M]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterN|N]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">O</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">P</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterQ|Q]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">R</td></tr>
+<tr><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterS|S]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterT|T]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">U</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">V</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">W</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterX|X]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:1px dashed #C9BBA0;border-radius:6px;color:#8C6D3F;font-size:14px;font-weight:700;padding:0;">Y</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterZ|Z]]</td><td style="width:38px;height:38px;text-align:center;vertical-align:middle;background:#FFFFFF;border:4px solid #2E4A6B;border-radius:6px;font-size:14px;font-weight:700;padding:0;">[[#letterHash|#]]</td></tr>
+    </table>
+  </div>
 
 </div>
 
-</div>
+<!-- ==================== 字母分组条目 ==================== -->
 
-<!-- 字母跳转导航：有内容的字母可点，空字母显示为灰色 -->
-<div class="wy-letter-nav">
- [[#letterA|A]] · <span class="wy-letter-disabled">B</span> · [[#letterC|C]] · [[#letterD|D]] · <span class="wy-letter-disabled">E</span> · [[#letterF|F]] · <span class="wy-letter-disabled">G</span> · <span class="wy-letter-disabled">H</span> · <span class="wy-letter-disabled">I</span> · <span class="wy-letter-disabled">J</span> · <span class="wy-letter-disabled">K</span> · [[#letterL|L]] · [[#letterM|M]] · [[#letterN|N]] · <span class="wy-letter-disabled">O</span> · <span class="wy-letter-disabled">P</span> · [[#letterQ|Q]] · <span class="wy-letter-disabled">R</span> · [[#letterS|S]] · [[#letterT|T]] · <span class="wy-letter-disabled">U</span> · <span class="wy-letter-disabled">V</span> · <span class="wy-letter-disabled">W</span> · [[#letterX|X]] · <span class="wy-letter-disabled">Y</span> · [[#letterZ|Z]] · [[#letterHash|#]]
-</div>
-
-<!-- A -->
-<span id="letterA"></span>
-<div class="wy-letter-heading">A</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterA"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">A</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[暗岛科技生物集团]]
 </div>
 
-<!-- C -->
-<span id="letterC"></span>
-<div class="wy-letter-heading">C</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterC"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">C</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[昌伟研究院]]
 </div>
 
-<!-- D -->
-<span id="letterD"></span>
-<div class="wy-letter-heading">D</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterD"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">D</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[迪克研究所]]
 </div>
 
-<!-- F -->
-<span id="letterF"></span>
-<div class="wy-letter-heading">F</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterF"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">F</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[范德林德帮]]
 * [[反114514研究所]]
-*[[枫丹科学院]]
+* [[枫丹科学院]]
 </div>
 
-<!-- L -->
-<span id="letterL"></span>
-<div class="wy-letter-heading">L</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterL"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">L</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[洛圣都研究所]]
 </div>
 
-<!-- M -->
-<span id="letterM"></span>
-<div class="wy-letter-heading">M</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterM"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">M</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[木柜子研究所]]
 </div>
 
-<!-- N -->
-<span id="letterN"></span>
-<div class="wy-letter-heading">N</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterN"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">N</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[NPCS研究交流协会]]
 * [[诺贝尔奖委员会]]
 </div>
 
-<!-- Q -->
-<span id="letterQ"></span>
-<div class="wy-letter-heading">Q</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterQ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Q</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[全球超自然联盟]]
-*[[全球反李文亚反动伪科学协会]]
+* [[全球反李文亚反动伪科学协会]]
 </div>
 
-<!-- S -->
-<span id="letterS"></span>
-<div class="wy-letter-heading">S</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterS"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">S</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[Steam研究所]]
 </div>
 
-<!-- T -->
-<span id="letterT"></span>
-<div class="wy-letter-heading">T</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterT"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">T</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[泰姆瑞尔帝国国防部]]
 * [[泰姆瑞尔帝国]]
 * [[天际省]]
 * [[泰姆瑞尔晨风省]]
 </div>
 
-<!-- X -->
-<span id="letterX"></span>
-<div class="wy-letter-heading">X</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterX"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">X</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[先进科学研究会]]
 * [[香港中文大学（深圳）医学院]]
 * [[香港中文大学（深圳）第九书院]]
@@ -157,19 +126,13 @@ padding-bottom:6px;
 * [[香港中文大学（深圳）人文社科学院]]
 </div>
 
-<!-- Z -->
-<span id="letterZ"></span>
-<div class="wy-letter-heading">Z</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterZ"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">Z</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #B08D57;border-radius:8px;padding:12px 18px;line-height:2;">
 * [[紫金山天文台]]
 </div>
 
-<!-- # -->
-<span id="letterHash"></span>
-<div class="wy-letter-heading">#</div>
-<div class="wy-letter-rule"></div>
-<div class="wy-letter-card">
+<div id="letterHash"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2E4A6B;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">#</span></span></div>
+<div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #6B2737;border-radius:8px;padding:12px 18px;line-height:2;">
 <div class="wy-letter-columns">
 * [[114514研究所]]
 * [[114514研究所北美分部]]
@@ -179,6 +142,8 @@ padding-bottom:6px;
 * [[91研究所]]
 * [[9178工作室]]
 </div>
+</div>
+
 </div>
 
 </div>
