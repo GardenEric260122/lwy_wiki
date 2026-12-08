@@ -1,10 +1,63 @@
-<!-- 档案页 · 页面级优化版。仅使用内联样式 + wiki 原生链接语法，无需修改 MediaWiki:Common.css。注意：MediaWiki 不允许直接写锚标签，页内跳转一律用 [[#锚点|文字]]。 -->
+<!-- 档案页 · 页面级优化版（含新闻版）。仅使用内联样式 + wiki 原生链接语法，无需修改 MediaWiki:Common.css。注意：MediaWiki 不允许直接写锚标签，页内跳转一律用 [[#锚点|文字]]。新闻区采用「蜜桃橙 Peach」色阶：底色 peach-900 #934625，左边与标签用 peach-500 #F0A46F。 -->
 <div style="margin-bottom:8px;">
 <div style="font-family:Georgia,'Songti SC',serif;font-size:12px;font-style:italic;letter-spacing:5px;text-transform:uppercase;color:var(--wy-accent-bright);">ARCHIVUM · INDEX</div>
 <div style="margin:8px 0 6px;font-family:Georgia,'Songti SC',serif;font-size:36px;font-weight:700;line-height:1.2;color:var(--wy-heading-1);letter-spacing:1px;">档案</div>
 <hr style="width:64px;height:3px;margin:16px 0 0;background:var(--wy-accent);border:0;">
 </div>
 
+
+<div id="wy-news" style="scroll-margin-top:60px;">
+<h2 style="margin-top:1.6em;">新闻</h2>
+<p style="margin:10px 0 14px;font-size:13px;color:var(--wy-text-muted);font-family:Georgia,'Songti SC',serif;font-style:italic;">最新报道与动态，按时间倒序排列；在容器内逐条追加即可。</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;">
+
+<div style="flex:1 1 100%;min-width:0;padding:18px 20px;background:#934625;color:#F7F1E4;border:1px solid #8C6D3F;border-left:5px solid #F0A46F;border-radius:12px 0 12px 12px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);box-shadow:0 6px 20px rgba(147,70,37,.24);filter:drop-shadow(0 4px 8px rgba(147,70,37,.24));">
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+<div style="flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#F7F1E4;color:#934625;border-radius:6px;font-family:Georgia,'Songti SC',serif;font-size:22px;font-weight:700;line-height:1;">闻</div>
+<div style="flex:1 1 220px;min-width:0;">
+<div style="font-family:Georgia,'Songti SC',serif;font-size:16px;font-weight:700;line-height:1.45;color:#F7F1E4;">新闻 · 最新报道</div>
+<div style="margin:3px 0 0;font-family:Georgia,'Songti SC',serif;font-style:italic;font-size:12.5px;color:#FDEBDD;">文亚宇宙近期动态与快讯</div>
+</div>
+<div style="flex:0 0 auto;font-family:'Courier New',monospace;font-size:11px;color:#FADCC4;white-space:nowrap;">按期追加</div>
+</div>
+<div style="margin-top:12px;border-top:1px solid rgba(247,241,228,.25);">
+
+<!-- 单条：复制本行 <div>…</div> 即可“一条一条添加”，把「第X期」与「标题标题标题」换成实际内容 -->
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(247,241,228,.18);">
+<span style="flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#934625;background:#F0A46F;">第一期</span>
+<span style="flex:1 1 260px;min-width:0;font-family:Georgia,'Songti SC',serif;font-size:14px;font-weight:700;line-height:1.5;color:#F7F1E4;">[[新民科日报第一期|克隆室推门即是手术室。基层研究员宋昊绝笔！马耳他骑士团国通缉李文亚，李文亚痛批其是犯罪国家！]]</span>
+</div>
+
+<!-- <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(247,241,228,.18);">
+<span style="flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#934625;background:#F0A46F;">第二期</span>
+<span style="flex:1 1 260px;min-width:0;font-family:Georgia,'Songti SC',serif;font-size:14px;font-weight:700;line-height:1.5;color:#F7F1E4;">标题标题标题</span>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(247,241,228,.18);">
+<span style="flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#934625;background:#F0A46F;">第三期</span>
+<span style="flex:1 1 260px;min-width:0;font-family:Georgia,'Songti SC',serif;font-size:14px;font-weight:700;line-height:1.5;color:#F7F1E4;">标题标题标题</span>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(247,241,228,.18);">
+<span style="flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#934625;background:#F0A46F;">第四期</span>
+<span style="flex:1 1 260px;min-width:0;font-family:Georgia,'Songti SC',serif;font-size:14px;font-weight:700;line-height:1.5;color:#F7F1E4;">标题标题标题</span>
+</div> -->
+
+<!-- <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(247,241,228,.18);">
+<span style="flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#934625;background:#F0A46F;">第五期</span>
+<span style="flex:1 1 260px;min-width:0;font-family:Georgia,'Songti SC',serif;font-size:14px;font-weight:700;line-height:1.5;color:#F7F1E4;">标题标题标题</span>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:12px 0;">
+<span style="flex:0 0 auto;display:inline-block;padding:1px 8px;border-radius:4px;font-size:11px;font-weight:700;color:#934625;background:#F0A46F;">第六期</span>
+<span style="flex:1 1 260px;min-width:0;font-family:Georgia,'Songti SC',serif;font-size:14px;font-weight:700;line-height:1.5;color:#F7F1E4;">标题标题标题</span>
+</div> -->
+
+</div>
+</div>
+
+</div>
+</div>
 
 <div id="wy-video" style="scroll-margin-top:60px;">
 <h2 style="margin-top:1.6em;">视频记录</h2>

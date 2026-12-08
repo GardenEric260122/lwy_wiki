@@ -1,148 +1,42 @@
-<infobox>
-
-  <title source="name">
-    <default>{{PAGENAME}}</default>
-  </title>
-
-  <image source="image">
-    <caption source="caption"/>
-  </image>
-
-  <!-- 基本信息 -->
-
-  <group>
-    <header>基本信息</header>
-
-    <!-- ===== 原模板 ===== -->
-
-    <data source="foreign_name">
-      <label>外文名</label>
-    </data>
-
-    <data source="founded">
-      <label>成立时间</label>
-    </data>
-
-    <data source="founder">
-      <label>创立者</label>
-    </data>
-
-    <data source="director">
-      <label>负责人</label>
-    </data>
-
-    <data source="location">
-      <label>所在地</label>
-    </data>
-
-    <data source="fields">
-      <label>研究领域</label>
-    </data>
-
-    <data source="evaluation">
-      <label>机构评价</label>
-    </data>
-
-    <!-- ===== 新增 ===== -->
-
-    <data source="type">
-      <label>机构类型</label>
-    </data>
-
-    <data source="status">
-      <label>现状</label>
-    </data>
-
-    <data source="capital">
-      <label>首府</label>
-    </data>
-
-    <data source="largest_city">
-      <label>最大城市</label>
-    </data>
-
-    <data source="official_language">
-      <label>官方语言</label>
-    </data>
-
-    <data source="ethnic_groups">
-      <label>主要族群</label>
-    </data>
-
-    <data source="population_estimate">
-      <label>人口</label>
-    </data>
-
-    <data source="area_km2">
-      <label>面积</label>
-    </data>
-
-  </group>
-
-
-  <!-- 组织 -->
-
-  <group>
-    <header>组织信息</header>
-
-    <data source="members">
-      <label>人员规模</label>
-    </data>
-
-    <data source="departments">
-      <label>下属部门</label>
-    </data>
-
-    <data source="affiliation">
-      <label>所属体系</label>
-    </data>
-
-    <data source="projects">
-      <label>主要项目</label>
-    </data>
-
-    <data source="achievements">
-      <label>代表成果</label>
-    </data>
-
-    <data source="important_persons">
-      <label>重要人物</label>
-    </data>
-
-    <data source="ruler">
-      <label>负责人／统治者</label>
-    </data>
-
-  </group>
-
-
-  <!-- 历史 -->
-
-  <group>
-    <header>历史与评价</header>
-
-    <data source="history">
-      <label>发展历程</label>
-    </data>
-
-    <data source="controversy">
-      <label>主要争议</label>
-    </data>
-
-    <!-- 旧模板已有 -->
-    <data source="evaluation">
-      <label>机构评价</label>
-    </data>
-
-    <data source="rival">
-      <label>主要对立方</label>
-    </data>
-
-  </group>
-
-</infobox>
-
+<includeonly>
+<div style="float:right;width:320px;max-width:100%;margin:0 0 16px 18px;border:1px solid #B8C0DC;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.08);font-size:88%;line-height:1.62;background:#FFFFFF;">
+<table style="width:100%;border-collapse:collapse;">
+<tr><th colspan="2" style="background:linear-gradient(180deg,#EDEFF9,#DEE2F2);color:#2C3A6B;font-size:118%;font-weight:700;text-align:center;padding:11px 12px;border-bottom:3px solid #3B4E8C;letter-spacing:.5px;">{{{name|机构名}}}</th></tr>
+{{#if:{{{image|}}}|<tr><td colspan="2" style="text-align:center;background:#FBFDFD;padding:8px;">[[File:{{{image|}}}|300px]]</td></tr>}}
+{{#if:{{{caption|}}}|<tr><td colspan="2" style="text-align:center;font-size:85%;color:#6B5F4F;padding:0 10px 8px;background:#FBFDFD;">{{{caption|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#DEE2F2;color:#2C3A6B;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #B8C0DC;">基本信息</th></tr>
+{{#if:{{{foreign_name|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">外文名</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{foreign_name|}}}</td></tr>}}
+{{#if:{{{type|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">机构类型</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{type|}}}</td></tr>}}
+{{#if:{{{founded|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">成立时间</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{founded|}}}</td></tr>}}
+{{#if:{{{founder|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">创立者</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{founder|}}}</td></tr>}}
+{{#if:{{{director|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">负责人</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{director|}}}</td></tr>}}
+{{#if:{{{location|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">所在地</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{location|}}}</td></tr>}}
+{{#if:{{{status|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">现状</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{status|}}}</td></tr>}}
+{{#if:{{{capital|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">首府</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{capital|}}}</td></tr>}}
+{{#if:{{{largest_city|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">最大城市</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{largest_city|}}}</td></tr>}}
+{{#if:{{{official_language|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">官方语言</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{official_language|}}}</td></tr>}}
+{{#if:{{{ethnic_groups|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">主要族群</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{ethnic_groups|}}}</td></tr>}}
+{{#if:{{{population_estimate|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">人口</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{population_estimate|}}}</td></tr>}}
+{{#if:{{{area_km2|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">面积</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{area_km2|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#DEE2F2;color:#2C3A6B;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #B8C0DC;">组织信息</th></tr>
+{{#if:{{{members|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">人员规模</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{members|}}}</td></tr>}}
+{{#if:{{{departments|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">下属部门</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{departments|}}}</td></tr>}}
+{{#if:{{{affiliation|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">所属体系</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{affiliation|}}}</td></tr>}}
+{{#if:{{{fields|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">研究领域</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{fields|}}}</td></tr>}}
+{{#if:{{{projects|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">主要项目</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{projects|}}}</td></tr>}}
+{{#if:{{{achievements|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">代表成果</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{achievements|}}}</td></tr>}}
+{{#if:{{{important_persons|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">重要人物</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{important_persons|}}}</td></tr>}}
+{{#if:{{{ruler|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">负责人／统治者</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{ruler|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#DEE2F2;color:#2C3A6B;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #B8C0DC;">历史与评价</th></tr>
+{{#if:{{{history|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">发展历程</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{history|}}}</td></tr>}}
+{{#if:{{{controversy|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">主要争议</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{controversy|}}}</td></tr>}}
+{{#if:{{{evaluation|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">机构评价</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{evaluation|}}}</td></tr>}}
+{{#if:{{{rival|}}}|<tr><th style="width:78px;background:#EDEFF9;color:#2C3A6B;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #B8C0DC;vertical-align:top;">主要对立方</th><td style="padding:7px 10px;border-top:1px solid #B8C0DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{rival|}}}</td></tr>}}
+</table>
+</div>
+</includeonly>
 <noinclude>
-{{Documentation}}
+<!-- 信息框模板 · 活力浅色版（accent=indigo） -->
+<!-- 参数：image/caption/foreign_name/type/founded/founder/location/status/director/members/departments/affiliation/fields/projects/achievements/history/controversy/evaluation/capital/largest_city/official_language/ethnic_groups/population_estimate/area_km2/important_persons/ruler/rival -->
 [[分类:模板]]
 </noinclude>

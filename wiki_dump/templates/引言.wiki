@@ -1,40 +1,21 @@
 <includeonly>
-<div style="
-max-width:760px;
-margin:1.4em auto;
-padding:20px 28px;
-background:#F7F1E4;
-border:1px solid #C9BBA0;
-border-left:4px solid #B08D57;
-border-radius:4px;
-font-family:Georgia,'Songti SC','STSong',serif;
-color:#2B2621;
-line-height:1.9;
-">
-{{#if:{{{title|}}}|
-<div style="font-size:12px;color:#8C6D3F;letter-spacing:2px;margin-bottom:8px;">
-{{{title}}}
+<div style="position:relative;max-width:760px;margin:1.5em auto;background:linear-gradient(160deg,#FFFFFF 0%,#FBF4E6 100%);border:1px solid #D8CDB6;border-radius:14px;box-shadow:0 8px 24px rgba(140,109,63,.12);overflow:hidden;font-family:Georgia,'Songti SC','STSong',serif;color:#2B2621;">
+<div style="display:flex;">
+<div style="flex:0 0 8px;background:linear-gradient(180deg,#C77D3A,#B08D57,#8C6D3F);"></div>
+<div style="flex:1 1 auto;min-width:0;padding:18px 26px 16px;position:relative;">
+<span style="position:absolute;top:-4px;left:10px;font-size:74px;line-height:1;color:rgba(176,141,87,.22);font-family:Georgia,serif;pointer-events:none;">&#8220;</span>
+{{#if:{{{title|}}}|<div style="position:relative;display:inline-block;margin-bottom:8px;padding:2px 11px;border-radius:12px;background:#FBF4E6;border:1px solid #D8CDB6;font-size:12px;color:#8C6D3F;letter-spacing:1px;">{{{title}}}</div>}}
+<div style="position:relative;font-size:105%;font-style:italic;line-height:1.95;padding-left:6px;">{{{text|}}}</div>
+{{#if:{{{author|}}}|<div style="display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-top:12px;">
+<span style="width:30px;height:2px;background:linear-gradient(90deg,transparent,#B08D57);"></span>
+<span style="display:inline-flex;width:22px;height:22px;border-radius:50%;background:#B08D57;color:#FFFDF7;align-items:center;justify-content:center;font-size:11px;">言</span>
+<span style="font-size:13px;color:#6F5630;font-weight:700;">{{{author}}}</span>
+</div>}}
 </div>
-}}
-<div style="font-size:105%;font-style:italic;">
-{{{text|}}}
 </div>
-{{#if:{{{author|}}}|
-<div style="text-align:right;margin-top:10px;font-size:13px;color:#1B2A41;font-weight:bold;font-style:normal;">
-——{{{author}}}
-</div>
-}}
 </div>
 </includeonly><noinclude>
 == 用法 ==
-基础用法：
-<pre>
-{{引言
-|text=“我把它命名为黑体。我认为它既不属于微生物，也不属于动物。”
-|author=李文亚
-}}
-</pre>
-完整用法：
 <pre>
 {{引言
 |title=研究讲述节选｜命名与分类阶段
@@ -44,23 +25,13 @@ line-height:1.9;
 </pre>
 == 参数 ==
 {| class="wikitable"
-! 参数
-! 说明
+! 参数 !! 必填 !! 说明
 |-
-| title
-| 标题（可选）
+| title || 否 || 标题小签（可选）
 |-
-| text
-| 引言正文（必填）
+| text || 是 || 引言正文
 |-
-| author
-| 来源、人物或署名（可选）
+| author || 否 || 来源／人物／署名
 |}
-== 示例 ==
-{{引言
-|title=研究讲述节选｜命名与分类阶段
-|text=“我把它命名为黑体。我认为它既不属于微生物，也不属于动物。”
-|author=李文亚
-}}
 [[Category:引用模板]]
 </noinclude>

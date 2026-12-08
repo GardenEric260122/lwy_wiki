@@ -1,41 +1,25 @@
-<infobox>
-  <title source="name">
-    <default>{{PAGENAME}}</default>
-  </title>
-
-  <image source="image">
-    <caption source="caption"/>
-  </image>
-
-  <group>
-    <header>基本信息</header>
-    <data source="foreign_name">
-      <label>外文名</label>
-    </data>
-    <data source="birth_date">
-      <label>出生日期</label>
-    </data>
-    <data source="birth_place">
-      <label>出生地</label>
-    </data>
-    <data source="occupation">
-      <label>职业/身份</label>
-    </data>
-  </group>
-
-  <group>
-    <header>任职与研究</header>
-    <data source="affiliation">
-      <label>所属机构</label>
-    </data>
-    <data source="position">
-      <label>主要职务</label>
-    </data>
-    <data source="fields">
-      <label>研究领域</label>
-    </data>
-    <data source="rival">
-      <label>主要争议对象</label>
-    </data>
-  </group>
-</infobox>
+<includeonly>
+<div style="float:right;width:320px;max-width:100%;margin:0 0 16px 18px;border:1px solid #C3B2DC;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.08);font-size:88%;line-height:1.62;background:#FFFFFF;">
+<table style="width:100%;border-collapse:collapse;">
+<tr><th colspan="2" style="background:linear-gradient(180deg,#F3EEFA,#E2D6F2);color:#4E326F;font-size:118%;font-weight:700;text-align:center;padding:11px 12px;border-bottom:3px solid #6A4C93;letter-spacing:.5px;">{{{name|人物名}}}</th></tr>
+{{#if:{{{image|}}}|<tr><td colspan="2" style="text-align:center;background:#FBFDFD;padding:8px;">[[File:{{{image|}}}|300px]]</td></tr>}}
+{{#if:{{{caption|}}}|<tr><td colspan="2" style="text-align:center;font-size:85%;color:#6B5F4F;padding:0 10px 8px;background:#FBFDFD;">{{{caption|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#E2D6F2;color:#4E326F;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #C3B2DC;">基本信息</th></tr>
+{{#if:{{{foreign_name|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">外文名</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{foreign_name|}}}</td></tr>}}
+{{#if:{{{birth_date|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">出生日期</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{birth_date|}}}</td></tr>}}
+{{#if:{{{birth_place|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">出生地</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{birth_place|}}}</td></tr>}}
+{{#if:{{{occupation|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">职业/身份</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{occupation|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#E2D6F2;color:#4E326F;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #C3B2DC;">任职与研究</th></tr>
+{{#if:{{{affiliation|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">所属机构</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{affiliation|}}}</td></tr>}}
+{{#if:{{{position|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">主要职务</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{position|}}}</td></tr>}}
+{{#if:{{{fields|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">研究领域</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{fields|}}}</td></tr>}}
+{{#if:{{{colleagues|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">同事</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{colleagues|}}}</td></tr>}}
+{{#if:{{{rival|}}}|<tr><th style="width:78px;background:#F3EEFA;color:#4E326F;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #C3B2DC;vertical-align:top;">主要争议对象</th><td style="padding:7px 10px;border-top:1px solid #C3B2DC;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{rival|}}}</td></tr>}}
+</table>
+</div>
+</includeonly>
+<noinclude>
+<!-- 信息框模板 · 活力浅色版（accent=purple） -->
+<!-- 参数：image/caption/foreign_name/birth_date/birth_place/occupation/affiliation/position/fields/colleagues/rival -->
+[[分类:模板]]
+</noinclude>

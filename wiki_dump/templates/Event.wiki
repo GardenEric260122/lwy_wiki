@@ -1,28 +1,19 @@
 <includeonly>
-<table class="wikitable" style="float:right; width:300px; margin-left:10px; font-size:90%;">
-<tr>
-<th colspan="2" style="text-align:center; background-color:#2a2a2a; color:white;">{{{name|事件}}}</th>
-</tr>
-{{#if:{{{image|}}}|
-<tr><td colspan="2" style="text-align:center;">{{{image}}}</td></tr>
-}}
-{{#if:{{{caption|}}}|
-<tr><td colspan="2" style="text-align:center; font-size:85%;">{{{caption}}}</td></tr>
-}}
-{{#if:{{{type|}}}|
-<tr><th>类型</th><td>{{{type}}}</td></tr>
-}}
-{{#if:{{{date|}}}|
-<tr><th>日期</th><td>{{{date}}}</td></tr>
-}}
-{{#if:{{{location|}}}|
-<tr><th>地点</th><td>{{{location}}}</td></tr>
-}}
-{{#if:{{{organizer|}}}|
-<tr><th>组织者</th><td>{{{organizer}}}</td></tr>
-}}
-{{#if:{{{outcome|}}}|
-<tr><th>结果</th><td>{{{outcome}}}</td></tr>
-}}
+<div style="float:right;width:320px;max-width:100%;margin:0 0 16px 18px;border:1px solid #A9CBD2;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.08);font-size:88%;line-height:1.62;background:#FFFFFF;">
+<table style="width:100%;border-collapse:collapse;">
+<tr><th colspan="2" style="background:linear-gradient(180deg,#EAF5F6,#D6EAEC);color:#1F5563;font-size:118%;font-weight:700;text-align:center;padding:11px 12px;border-bottom:3px solid #2E6B7A;letter-spacing:.5px;">{{{name|事件}}}</th></tr>
+{{#if:{{{image|}}}|<tr><td colspan="2" style="text-align:center;background:#FBFDFD;padding:8px;">{{{image|}}}</td></tr>}}
+{{#if:{{{caption|}}}|<tr><td colspan="2" style="text-align:center;font-size:85%;color:#6B5F4F;padding:0 10px 8px;background:#FBFDFD;">{{{caption|}}}</td></tr>}}
+{{#if:{{{type|}}}|<tr><th style="width:78px;background:#EAF5F6;color:#1F5563;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A9CBD2;vertical-align:top;">类型</th><td style="padding:7px 10px;border-top:1px solid #A9CBD2;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{type|}}}</td></tr>}}
+{{#if:{{{date|}}}|<tr><th style="width:78px;background:#EAF5F6;color:#1F5563;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A9CBD2;vertical-align:top;">日期</th><td style="padding:7px 10px;border-top:1px solid #A9CBD2;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{date|}}}</td></tr>}}
+{{#if:{{{location|}}}|<tr><th style="width:78px;background:#EAF5F6;color:#1F5563;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A9CBD2;vertical-align:top;">地点</th><td style="padding:7px 10px;border-top:1px solid #A9CBD2;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{location|}}}</td></tr>}}
+{{#if:{{{organizer|}}}|<tr><th style="width:78px;background:#EAF5F6;color:#1F5563;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A9CBD2;vertical-align:top;">组织者</th><td style="padding:7px 10px;border-top:1px solid #A9CBD2;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{organizer|}}}</td></tr>}}
+{{#if:{{{outcome|}}}|<tr><th style="width:78px;background:#EAF5F6;color:#1F5563;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A9CBD2;vertical-align:top;">结果</th><td style="padding:7px 10px;border-top:1px solid #A9CBD2;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{outcome|}}}</td></tr>}}
 </table>
+</div>
 </includeonly>
+<noinclude>
+<!-- 信息框模板 · 活力浅色版（accent=teal） -->
+<!-- 参数：image（写完整 File 链接）/caption/type/date/location/organizer/outcome -->
+[[分类:模板]]
+</noinclude>

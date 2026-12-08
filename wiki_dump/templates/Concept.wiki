@@ -1,0 +1,20 @@
+<includeonly>
+<div style="float:right;width:320px;max-width:100%;margin:0 0 16px 18px;border:1px solid #A7CFC8;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.08);font-size:88%;line-height:1.62;background:#FFFFFF;">
+<table style="width:100%;border-collapse:collapse;">
+<tr><th colspan="2" style="background:linear-gradient(180deg,#E9F2EF,#D7E8E2);color:#164F49;font-size:118%;font-weight:700;text-align:center;padding:11px 12px;border-bottom:3px solid #1F6B62;letter-spacing:.5px;">{{{name|概念}}}</th></tr>
+{{#if:{{{image|}}}|<tr><td colspan="2" style="text-align:center;background:#FBFDFD;padding:8px;">[[File:{{{image|}}}|300px]]</td></tr>}}
+{{#if:{{{caption|}}}|<tr><td colspan="2" style="text-align:center;font-size:85%;color:#6B5F4F;padding:0 10px 8px;background:#FBFDFD;">{{{caption|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#D7E8E2;color:#164F49;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #A7CFC8;">基本信息</th></tr>
+{{#if:{{{foreign_name|}}}|<tr><th style="width:78px;background:#E9F2EF;color:#164F49;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A7CFC8;vertical-align:top;">外文名</th><td style="padding:7px 10px;border-top:1px solid #A7CFC8;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{foreign_name|}}}</td></tr>}}
+{{#if:{{{proposer|}}}|<tr><th style="width:78px;background:#E9F2EF;color:#164F49;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A7CFC8;vertical-align:top;">提出者</th><td style="padding:7px 10px;border-top:1px solid #A7CFC8;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{proposer|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#D7E8E2;color:#164F49;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #A7CFC8;">概念用途</th></tr>
+{{#if:{{{core_usage|}}}|<tr><th style="width:78px;background:#E9F2EF;color:#164F49;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A7CFC8;vertical-align:top;">核心用途</th><td style="padding:7px 10px;border-top:1px solid #A7CFC8;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{core_usage|}}}</td></tr>}}
+{{#if:{{{key_targets|}}}|<tr><th style="width:78px;background:#E9F2EF;color:#164F49;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #A7CFC8;vertical-align:top;">主要对象</th><td style="padding:7px 10px;border-top:1px solid #A7CFC8;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{key_targets|}}}</td></tr>}}
+</table>
+</div>
+</includeonly>
+<noinclude>
+<!-- 信息框模板 · 活力浅色版（accent=green） -->
+<!-- 参数：foreign_name/proposer/core_usage/key_targets -->
+[[分类:模板]]
+</noinclude>

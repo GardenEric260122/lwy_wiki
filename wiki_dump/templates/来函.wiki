@@ -1,39 +1,25 @@
 <includeonly>
-<div style="
-max-width:760px;
-margin:1.4em auto;
-padding:20px 28px;
-background:#F7F1E4;
-border:1px solid #C9BBA0;
-border-right:4px solid #6B2737;
-border-radius:4px;
-font-family:Georgia,'Songti SC','STSong',serif;
-color:#2B2621;
-line-height:1.9;
-">
-{{#if:{{{title|}}}|
-<div style="font-size:12px;color:#6B2737;letter-spacing:2px;margin-bottom:8px;">
-{{{title}}}
+<div style="position:relative;max-width:780px;margin:1.6em auto;background:linear-gradient(160deg,#FFFDFC 0%,#FBEBEE 72%);border:1px solid #D6A3AD;border-radius:14px;box-shadow:0 10px 28px rgba(107,31,46,.12);overflow:hidden;font-family:Georgia,'Songti SC','STSong',serif;color:#2B2621;">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:11px 20px;background:linear-gradient(120deg,#8E2B3E,#B0455B);">
+<div style="display:flex;align-items:center;gap:10px;color:#FFF3F5;">
+<span style="display:inline-flex;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);align-items:center;justify-content:center;font-size:14px;font-weight:700;">函</span>
+<span style="letter-spacing:4px;font-size:13px;font-weight:700;">来 &#160; 函</span>
 </div>
-}}
-<div style="font-size:105%;font-style:italic;">
-{{{text|}}}
+<span style="font-family:'Courier New',monospace;font-size:10.5px;letter-spacing:2px;color:#F7D9DF;">INCOMING&#160;&#183;&#160;LETTER</span>
 </div>
-{{#if:{{{author|}}}|
-<div style="text-align:right;margin-top:10px;font-size:13px;color:#1B2A41;font-weight:bold;font-style:normal;">
-——{{{author}}}
+<div style="position:relative;padding:18px 24px 12px;">
+{{#if:{{{title|}}}|<div style="display:inline-block;margin-bottom:9px;padding:2px 11px;border-radius:12px;background:#FAEBEE;border:1px solid #D6A3AD;font-size:12px;color:#8E2B3E;letter-spacing:1px;">{{{title}}}</div>}}
+<div style="position:absolute;top:16px;right:22px;width:52px;height:64px;background:#FFFFFF;border:2px dashed #C4707F;border-radius:4px;transform:rotate(6deg);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#8E2B3E;font-size:11px;line-height:1.2;letter-spacing:2px;box-shadow:0 2px 6px rgba(142,43,62,.15);"><span style="font-size:17px;line-height:1;">&#9993;</span>函</div>
+<div style="font-size:105%;font-style:italic;line-height:1.95;padding-right:66px;">{{{text|}}}</div>
 </div>
-}}
+{{#if:{{{author|}}}|<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:8px 24px 16px;">
+<span style="width:36px;height:2px;background:linear-gradient(90deg,transparent,#C4707F);"></span>
+<span style="font-size:13px;color:#6B1F2E;font-weight:700;">——{{{author}}}</span>
+<span style="display:inline-flex;width:30px;height:30px;border-radius:6px;background:#8E2B3E;color:#FFF3F5;align-items:center;justify-content:center;font-size:13px;transform:rotate(-6deg);box-shadow:0 2px 6px rgba(142,43,62,.3);">印</span>
+</div>}}
 </div>
 </includeonly><noinclude>
 == 用法 ==
-基础用法：
-<pre>
-{{来函
-|text=“我们委员会五百六十名科学家一致认为，应该改成白体生物这个名称。”
-}}
-</pre>
-完整用法：
 <pre>
 {{来函
 |title=来函节选｜署名真实性有争议
@@ -43,22 +29,13 @@ line-height:1.9;
 </pre>
 == 参数 ==
 {| class="wikitable"
-! 参数
-! 说明
+! 参数 !! 必填 !! 说明
 |-
-| title
-| 标题（可选）
+| title || 否 || 标题小签（可选）
 |-
-| text
-| 来函正文（必填）
+| text || 是 || 来函正文
 |-
-| author
-| 来函来源或署名（可选）
+| author || 否 || 来函来源／署名
 |}
-== 示例 ==
-{{来函
-|title=来函节选｜署名真实性有争议
-|text=“我们委员会五百六十名科学家一致认为，应该改成白体生物这个名称。”
-}}
 [[Category:引用模板]]
 </noinclude>

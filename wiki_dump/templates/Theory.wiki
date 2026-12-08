@@ -1,44 +1,24 @@
-<infobox>
-  <title source="name">
-    <default>{{PAGENAME}}</default>
-  </title>
-
-  <image source="image">
-    <caption source="caption"/>
-  </image>
-
-  <group>
-    <header>基本信息</header>
-    <data source="foreign_name">
-      <label>外文名</label>
-    </data>
-    <data source="proposer">
-      <label>提出者</label>
-    </data>
-    <data source="proposed_date">
-      <label>提出时间</label>
-    </data>
-    <data source="field">
-      <label>所属领域</label>
-    </data>
-  </group>
-
-  <group>
-    <header>理论内容</header>
-    <data source="core_claim">
-      <label>核心主张</label>
-    </data>
-    <data source="key_concepts">
-      <label>关键概念</label>
-    </data>
-    <data source="related_theories">
-      <label>相关理论</label>
-    </data>
-    <data source="status">
-      <label>学术地位</label>
-    </data>
-  </group>
-</infobox><noinclude>
-{{Documentation}}
+<includeonly>
+<div style="float:right;width:320px;max-width:100%;margin:0 0 16px 18px;border:1px solid #E3C39B;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(27,42,65,.08);font-size:88%;line-height:1.62;background:#FFFFFF;">
+<table style="width:100%;border-collapse:collapse;">
+<tr><th colspan="2" style="background:linear-gradient(180deg,#FBF1E4,#F6E4CC);color:#A05E22;font-size:118%;font-weight:700;text-align:center;padding:11px 12px;border-bottom:3px solid #C77D3A;letter-spacing:.5px;">{{{name|理论名}}}</th></tr>
+{{#if:{{{image|}}}|<tr><td colspan="2" style="text-align:center;background:#FBFDFD;padding:8px;">[[File:{{{image|}}}|300px]]</td></tr>}}
+{{#if:{{{caption|}}}|<tr><td colspan="2" style="text-align:center;font-size:85%;color:#6B5F4F;padding:0 10px 8px;background:#FBFDFD;">{{{caption|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#F6E4CC;color:#A05E22;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #E3C39B;">基本信息</th></tr>
+{{#if:{{{foreign_name|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">外文名</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{foreign_name|}}}</td></tr>}}
+{{#if:{{{proposer|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">提出者</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{proposer|}}}</td></tr>}}
+{{#if:{{{proposed_date|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">提出时间</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{proposed_date|}}}</td></tr>}}
+{{#if:{{{field|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">所属领域</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{field|}}}</td></tr>}}
+<tr><th colspan="2" style="background:#F6E4CC;color:#A05E22;font-weight:700;text-align:left;padding:6px 12px;letter-spacing:1px;border-top:1px solid #E3C39B;">理论内容</th></tr>
+{{#if:{{{core_claim|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">核心主张</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{core_claim|}}}</td></tr>}}
+{{#if:{{{key_concepts|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">关键概念</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{key_concepts|}}}</td></tr>}}
+{{#if:{{{related_theories|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">相关理论</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{related_theories|}}}</td></tr>}}
+{{#if:{{{status|}}}|<tr><th style="width:78px;background:#FBF1E4;color:#A05E22;font-weight:700;text-align:left;padding:7px 10px;border-top:1px solid #E3C39B;vertical-align:top;">学术地位</th><td style="padding:7px 10px;border-top:1px solid #E3C39B;background:#FFFFFF;color:#2B2621;vertical-align:top;">{{{status|}}}</td></tr>}}
+</table>
+</div>
+</includeonly>
+<noinclude>
+<!-- 信息框模板 · 活力浅色版（accent=amber） -->
+<!-- 参数：image/caption/foreign_name/proposer/proposed_date/field/core_claim/key_concepts/related_theories/status -->
 [[分类:模板]]
 </noinclude>

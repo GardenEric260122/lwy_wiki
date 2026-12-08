@@ -1,30 +1,15 @@
 <includeonly>
-<div style="
-background:#EDE4D3;
-border:1px solid #C9BBA0;
-border-radius:16px;
-overflow:hidden;
-margin:20px 0;
-box-shadow:0 2px 6px rgba(27,42,65,.10);
-">
-<div style="
-background:#1B2A41;
-padding:18px 28px;
-font-size:26px;
-font-weight:bold;
-color:#EDE4D3;
-border-bottom:3px solid #B08D57;
-">
-{{{title|{{PAGENAME}}}}}
+<div style="margin:22px 0;border:1px solid #A9CBD2;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px rgba(27,42,65,.10);background:linear-gradient(135deg,#FFFFFF 0%,#E9F4F5 55%,#EDF0FB 100%);">
+<div style="display:flex;align-items:stretch;">
+<div style="flex:0 0 12px;background:linear-gradient(180deg,#2E6B7A,#3B4E8C,#6A4C93,#C77D3A);"></div>
+<div style="flex:1 1 auto;min-width:0;padding:22px 30px 18px;">
+<div style="display:flex;align-items:center;gap:9px;font-family:'Courier New',monospace;font-size:10.5px;letter-spacing:3px;color:#2E6B7A;"><span style="display:inline-block;width:22px;height:3px;background:#C77D3A;border-radius:2px;"></span>文亚宇宙 &#183; WIKI PAGE</div>
+<div style="margin:9px 0 4px;font-family:Georgia,'Songti SC','STSong',serif;font-size:30px;font-weight:800;line-height:1.15;color:#1B2A41;letter-spacing:.5px;">{{{title|{{PAGENAME}}}}}</div>
+<div style="width:76px;height:4px;margin:10px 0 14px;background:linear-gradient(90deg,#2E6B7A,#6A4C93,#C77D3A);border-radius:3px;"></div>
+<div style="font-size:105%;line-height:2;color:#2B2621;">{{{1|}}}</div>
 </div>
-<div style="
-padding:25px 35px;
-font-size:105%;
-line-height:2;
-color:#2B2621;
-">
-{{{1|}}}
 </div>
+<div style="height:6px;background:linear-gradient(90deg,#2E6B7A,#3B4E8C,#6A4C93,#1F6B62,#C77D3A,#8E2B3E);"></div>
 </div>
 </includeonly><noinclude>
 == 用法 ==
@@ -34,29 +19,13 @@ color:#2B2621;
 |欢迎来到本页面。本页面用于……
 }}
 </pre>
-== 模板参数 ==
+== 参数 ==
 {| class="wikitable"
-! 参数
-! 必填
-! 说明
-! 默认值
+! 参数 !! 必填 !! 说明
 |-
-| <code>title</code>
-| 否
-| 标题栏显示的文字。
-| 当前页面标题（{{PAGENAME}}）
+| title || 否 || 标题（默认页面名）
 |-
-| <code>1</code>
-| 是
-| 说明框正文内容，支持 Wiki 语法（列表、加粗、链接等）。
-| 无
+| 1 || 是 || 说明正文（支持 Wiki 语法）
 |}
-== 示例 ==
-{{页头
-|title=示例标题
-|这是一段示例说明文字，支持'''加粗'''、[[链接]]和列表：
-* 项目一
-* 项目二
-}}
 [[Category:信息模板]]
 </noinclude>
