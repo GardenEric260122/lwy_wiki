@@ -1,0 +1,6 @@
+<div style="width:100%;box-sizing:border-box;background:#EDE4D3;border:8px solid #1B2A41;padding:72px 32px 64px;text-align:center;font-family:Georgia,'Songti SC','STSong',serif;">
+<div style="font-size:80px;font-weight:1000;line-height:1.15;color:#6B2737;letter-spacing:8px;">逢考必过<br />旗开得胜</div>
+<div style="width:160px;height:4px;background:#B08D57;margin:48px auto 40px;"></div>
+<div style="font-size:16px;font-weight:700;line-height:1.6;letter-spacing:3px;color:#1B2A41;">「我们作为国家世界的发展；是依靠后来人,是依靠年轻人；只有这些年轻人,你们有能力学习研究,有能力做出啊科学研究成果,我们这个国家我们这个社会才能够向前发展！你们是国家兴旺的未来，只有你们走向正道，能够创造出人间奇迹，我们这个国家才会兴旺发达，我们的人民才能够安享永远的幸福生活。祝你们在学习中考试中能够取得更好的成绩，能够将来创创造出更加伟大的科学研究成果！」</div>
+<div style="font-size:22px;letter-spacing:3px;color:#1B2A41;text-align:right;padding-right:8%;margin-top:28px;">—— 李教授</div>
+</div>

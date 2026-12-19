@@ -78,6 +78,7 @@ __NOTOC__
 
 <div id="letterL"><span style="display:inline-block;margin:26px 0 8px;"><span style="display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background:#2F4A32;color:#F7F1E4;border-radius:6px;font-size:16px;font-weight:700;">L</span></span></div>
 <div style="width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #E6DCC8;border-left:4px solid #6B2737;border-radius:8px;padding:12px 18px;line-height:2;">
+* [[李文亚祝愿全国考研考生逢考必过事件]]
 * [[李文亚电脑入侵事件合集]]
 * [[李文亚谈中医与中草药治疗黑体生物事件]]
 * [[李文亚再次跑步驳斥下肢腐烂传闻事件]]
